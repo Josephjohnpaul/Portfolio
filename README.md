@@ -1,5 +1,7 @@
 # <JJP /> — Developer Portfolio
 
+🌐 **Live Site:** [portfolio-j9jt.onrender.com](https://portfolio-j9jt.onrender.com/)
+
 A programmer-themed personal portfolio website for **Joseph John Paul**, built with pure HTML, CSS & JavaScript.
 
 ## ✨ Features
